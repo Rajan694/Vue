@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue 3 Mastery — Interactive Tutorial</title>
+  </head>
+  <!-- data-bs-theme="dark" enables Bootstrap 5.3's built-in dark mode globally -->
+  <body data-bs-theme="dark">
+    <!-- Main Vue application mount target -->
+    <div id="app"></div>
+
+    <!--
+      Teleport target outside #app!
+      Used in Module 2 (Lifecycle & Teleport) to demonstrate <Teleport to="#teleport-footer">
+      Notice this sits completely outside <div id="app"> in the DOM!
+    -->
+    <div id="teleport-footer"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
